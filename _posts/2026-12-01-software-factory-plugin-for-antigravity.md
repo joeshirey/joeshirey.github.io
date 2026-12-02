@@ -127,6 +127,8 @@ If you have a GitHub repo with a backlog of issues, getting started takes four s
 
 Try two tickets on a live repo with dry run switched on to start (nothing merges and no reviewers get pinged). Check the [README](https://github.com/GoogleCloudLabs/swarm-coordinator#quickstart) for more quickstart prompts.
 
+To see the Kanban board, you need to open it. Go to the Overview Panel or toggle the Side Panel, then select **Plugins -> Swarm Coordinator**.
+
 Right now this needs to be kept up to date manually. If this gets any real usage, then I’ll look to add it to the Antigravity Marketplace, but for now if you want to update it just go to the original conversation in step 1 above and enter:
 
 ```
